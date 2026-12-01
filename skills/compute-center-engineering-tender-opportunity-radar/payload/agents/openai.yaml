@@ -1,0 +1,19 @@
+display_name: "算力中心工程招投标商机雷达"
+display_name_en: "Compute Center Engineering Tender Opportunity Radar"
+short_description: "发现算力中心工程建设招投标线索，核验工程范围与标段界面"
+description: "查询智算中心、人工智能计算中心与算力中心工程建设的招标、中标及采购意向公告，覆盖新建与改扩建、工程总承包与 EPC、土建与机房建筑、机电安装、供配电与 UPS、制冷与液冷、消防与弱电智能化、机柜与微模块、算力基础设施建设与集成、设计、监理及竣工验收；建设规模与机柜数、功率密度与能效指标、供配电与制冷方案、设备与工程界面、工期与验收标准、资质与业绩要求以公告及采购文件原文为准，不预设技术参数。默认全国近30个自然日第1页，按需核验工程范围与金额口径，分析默认近6个月有限样本。区分工程建设与机电安装、算力设备采购与集成、设计监理与运维服务；通用数据中心招采、智算云主机算力服务、AI 平台软件、服务器与加速卡供货、通用房建工程、专用电工程不自动纳入。整包总额不等于工程分项金额，不索取涉密图纸与账号密钥。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $compute-center-engineering-tender-opportunity-radar 查找算力中心工程招投标商机，并依据公告核验工程范围与标段划分、机柜数与功率密度、供配电与制冷方案、设备与工程界面、工期与验收标准及资质业绩要求。"
+examples_zh:
+  - "查全国近30天算力中心工程施工与EPC招标公告，先看第1页。"
+  - "核验这份招标是否明确写出工程范围与标段划分、机柜数与功率密度、供配电与制冷方案、设备与工程界面、工期与验收标准及资质业绩要求。"
+  - "分析近6个月算力中心工程招投标公告的地区分布，区分工程建设与机电安装、算力设备采购与集成、设计监理与运维服务，说明样本范围与限制。"
+examples_en:
+  - "Find AI compute center engineering and EPC tender notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the work scope and lot division, rack counts and power density, power and cooling schemes, the split between equipment and works, schedules, acceptance criteria, and qualification requirements."
+  - "Analyze the regional distribution of AI compute center engineering tenders over the last six months, separating construction and MEP works, equipment supply and integration, and design, supervision and operations, and state the sample limits."
+interface:
+  display_name: "算力中心工程招投标商机雷达"
+  short_description: "发现算力中心工程建设招投标线索，核验工程范围与标段界面"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $compute-center-engineering-tender-opportunity-radar 查找并核验算力中心工程招投标商机。"
